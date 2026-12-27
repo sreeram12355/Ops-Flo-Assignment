@@ -1,0 +1,4 @@
+The press was down for 6.5 hours and each hour costs 12000. What did it cost us?
+Parts were 8500 and labour was 3200. Estimate the repair cost.
+Summarise: Pump P-101 failed at 09:10. The mechanical seal was leaking. A spare seal was fitted. The pump restarted at 11:40.
+How long was the machine down?

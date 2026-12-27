@@ -1,0 +1,5 @@
+Motor on conveyor 3 trips the breaker every time it starts, and there is a burning smell.
+Gearbox on the mixer is making a grinding noise and vibrating more than usual.
+Temperature transmitter on boiler 2 reads -40 C although the boiler is running.
+Something feels off with the machine near bay 4.
+The indicator lamp on the control panel is dim.
